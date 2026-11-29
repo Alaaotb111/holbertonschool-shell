@@ -8,3 +8,4 @@
 6-create_local_variable: Creates a local variable BEST=School.
 7-create_global_variable: Creates a global variable BEST=School.
 8-true_knowledge: Prints 128 plus TRUEKNOWLEDGE.
+9-divide_and_rule: Prints the result of POWER divided by DIVIDE.
